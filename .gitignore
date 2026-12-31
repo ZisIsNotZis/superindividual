@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/HANDOFF.md
+!/superindividual/
+!/superindividual/*.py
+!/tests/
+!/tests/*.py
